@@ -1,5 +1,7 @@
 # hex-selfplay
 
+> **This repository is archived.** The engine now lives in the `engine/` folder of [hex-gnn-networks](https://github.com/charliejhart/hex-gnn-networks/tree/main/engine), with this repository's history. Changes after 14 December 2026 are made there.
+
 A self-play engine for the board game Hex, written in Rust. It plays many games at once with Monte Carlo tree search (MCTS). It sends the positions to a neural network in batches through libtorch, and writes the results as training samples.
 
 Training happens in PyTorch, in [hex-gnn-networks](https://github.com/charliejhart/hex-gnn-networks). Its `hexgnn.selfplay` module runs the loop: export the network, run this engine, train on the new games, repeat.
